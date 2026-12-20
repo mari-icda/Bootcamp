@@ -1,0 +1,4 @@
+{
+  "iterations": {"context": 120, "lexical": 210, "action": 180},
+  "weights": {"v2": 0.30, "context": 0.20, "lexical": 0.30, "action": 0.20}
+}

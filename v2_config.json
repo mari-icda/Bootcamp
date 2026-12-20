@@ -1,0 +1,29 @@
+{
+  "ndcg": 0.29992225589922145,
+  "baseline_ndcg": 0.29075774079919203,
+  "weights": {
+    "symmetric_text": 0.3333333333333333,
+    "symmetric": 0.3333333333333333,
+    "cross_compact": 0.3333333333333333
+  },
+  "iters": {
+    "cross_text": 110,
+    "query_softmax": 85,
+    "cross_compact": 85,
+    "symmetric": 135,
+    "symmetric_text": 255,
+    "original": 59
+  },
+  "day_scores": {
+    "3": {
+      "groups": 5938,
+      "original": 0.28971318273611246,
+      "improved": 0.29663555595003027
+    },
+    "4": {
+      "groups": 6397,
+      "original": 0.2917273493310923,
+      "improved": 0.30297312729179565
+    }
+  }
+}
